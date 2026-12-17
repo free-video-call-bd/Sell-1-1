@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070711">
+<title>Free Video Call | Get the App</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#070711;color:#f8f7ff;font-family:system-ui,"Noto Sans Bengali",sans-serif;min-height:100svh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,#5933a866,transparent 42%),radial-gradient(ellipse at 0% 70%,#075e7066,transparent 36%),radial-gradient(ellipse at 100% 85%,#76265b44,transparent 36%)}
+.noise{position:fixed;inset:0;opacity:.12;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+.shell{position:relative;width:min(100%,520px);min-height:100svh;margin:auto;padding:0 20px calc(25px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:850;letter-spacing:1.2px}.logo{width:39px;height:39px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#b49aff,#4ce8ed);color:#101020;font-size:21px;box-shadow:0 0 30px #8a70ff66}.live{font-size:10px;letter-spacing:1px;color:#a8ffe0;border:1px solid #69e9b444;border-radius:99px;padding:7px 10px;background:#43d99c0d}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:22px 0 26px}
+.visual{height:240px;position:relative;display:grid;place-items:center;margin-bottom:8px}
+.halo{position:absolute;width:210px;height:210px;border-radius:50%;border:1px solid #a68cff55;box-shadow:0 0 65px #8565ff28,inset 0 0 50px #42e4ec18;animation:breath 4s ease-in-out infinite}
+.halo:before,.halo:after{content:"";position:absolute;inset:14px;border:1px dashed #73eaf477;border-radius:50%;animation:spin 24s linear infinite}.halo:after{inset:-13px;border-style:solid;border-color:#f68bd955;animation-direction:reverse;animation-duration:32s}
+.device{width:143px;height:190px;border-radius:35px;border:1px solid #ffffffa8;background:linear-gradient(145deg,#282044,#101e35 70%);box-shadow:0 25px 75px #5e48c777,inset 0 0 25px #ffffff13;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;transform:rotate(-5deg);animation:float 5s ease-in-out infinite}
+.device:before{content:"";position:absolute;top:10px;width:42px;height:5px;background:#ffffff55;border-radius:9px}.screen{width:108px;height:145px;border-radius:24px;background:linear-gradient(150deg,#3a276b,#0c5263);display:grid;place-items:center;overflow:hidden;position:relative}.screen:before{content:"";position:absolute;width:130px;height:130px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 18px #ffffff08,0 0 0 38px #ffffff06}.camera{font-size:48px;filter:drop-shadow(0 0 16px #5ff5ff);z-index:1}
+.bubble{position:absolute;z-index:3;width:47px;height:47px;border-radius:16px;display:grid;place-items:center;font-size:22px;background:#ffffff12;border:1px solid #ffffff32;backdrop-filter:blur(14px);box-shadow:0 10px 35px #0005;animation:float 4s ease-in-out infinite}.b1{top:33px;left:calc(50% - 133px)}.b2{right:calc(50% - 142px);top:63px;animation-delay:-1s}.b3{bottom:12px;left:calc(50% - 119px);animation-delay:-2s}
+.kicker{font-size:10px;letter-spacing:2.4px;color:#a9f8ff;text-transform:uppercase;font-weight:800}.title{font-size:clamp(36px,10vw,51px);line-height:1.17;letter-spacing:-1.7px;margin:14px 0 13px;font-weight:900}.title em{font-style:normal;background:linear-gradient(95deg,#c5aaff 5%,#61f0ec 53%,#ff9bd6 95%);color:transparent;background-clip:text;-webkit-background-clip:text}.desc{font-size:14px;line-height:1.9;color:#b8bbd0;max-width:390px;margin:0 auto}
+.cta{margin:27px auto 0;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:#111022;padding:7px 8px 7px 20px;border-radius:19px;background:linear-gradient(105deg,#c1a5ff,#72f0e9);font-weight:900;font-size:16px;box-shadow:0 12px 42px #8068ff55;transition:.2s;position:relative;overflow:hidden}.cta:active{transform:scale(.975)}.cta .txt{display:flex;align-items:center;gap:10px}.dl-icon{width:46px;height:46px;border-radius:14px;background:#10132218;display:grid;place-items:center;font-size:24px}
+.meta{margin-top:12px;font-size:10px;color:#858ba5;letter-spacing:.5px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:29px}.tile{border:1px solid #ffffff19;background:linear-gradient(145deg,#ffffff10,#ffffff04);border-radius:17px;padding:14px 5px;backdrop-filter:blur(12px)}.tile strong{display:block;font-size:20px;margin-bottom:5px}.tile span{font-size:10px;color:#c1c5d7}
+.warning{margin-top:20px;text-align:left;padding:14px 15px;border-radius:16px;border:1px solid #ffcf7a30;background:#ffcf7a09}.warning b{font-size:11px;color:#ffd89a}.warning p{font-size:10px;line-height:1.7;color:#aeb2c5;margin:5px 0 0}
+footer;text-align:center
+.foot{text-align:center;padding-top:19px;font-size:10px;color:#727991}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}@keyframes breath{50%{transform:scale(1.06);opacity:.65}}
+@media(max-height:740px){.visual{height:195px;transform:scale(.86);margin:-8px 0 -10px}.hero{padding-top:8px}.strip{margin-top:18px}.title{font-size:37px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><div class="noise"></div><div class="shell">
+<header class="top"><div class="brand"><div class="logo">✦</div><span>FREE VIDEO CALL</span></div><div class="live">● DOWNLOAD PAGE</div></header>
+<main class="hero">
+<div class="visual" aria-hidden="true"><div class="halo"></div><div class="device"><div class="screen"><div class="camera">📹</div></div></div><div class="bubble b1">✨</div><div class="bubble b2">💬</div><div class="bubble b3">📲</div></div>
+<div class="kicker">YOUR NEXT APP IS HERE</div>
+<h1 class="title">এক ক্লিকেই<br><em>ডাউনলোড শুরু!</em></h1>
+<p class="desc">তোমার Android ফোনে Free Video Call অ্যাপটি নিতে নিচের বাটনে ট্যাপ করো। সহজ, ঝকঝকে আর মোবাইলের জন্য তৈরি অভিজ্ঞতা।</p>
+<a class="cta" href="https://raw.githubusercontent.com/free-video-call-bd/Sell-1-1/main/Free%20video%20call.apk"><span class="txt">⬇ <span>অ্যাপ ডাউনলোড করো</span></span><span class="dl-icon">➜</span></a>
+<div class="meta">ANDROID APK&nbsp; • &nbsp;DIRECT DOWNLOAD LINK</div>
+<div class="strip"><div class="tile"><strong>📱</strong><span>মোবাইল ফ্রেন্ডলি</span></div><div class="tile"><strong>⚡</strong><span>এক ক্লিক ডাউনলোড</span></div><div class="tile"><strong>💎</strong><span>নতুন লুক</span></div></div>
+<div class="warning"><b>❤️‍🔥❤️‍🔥❤️‍🔥</p></div>
+</main><footer class="foot">© 2026 FREE VIDEO CALL</footer>
+</div></body></html>
